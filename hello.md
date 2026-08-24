@@ -7,10 +7,12 @@ git clone
 - clone/copy the repo on GitHub
 
 
-git chekcout -b newbranch
+git checkout -b newbranch
 - creates a new branch
 - does not affect main branch
 - git switch branchname (switch branches)
+- git switch -c branchname
+    - modern: create new and switches to that new branch
 
 
 git add .
@@ -35,7 +37,12 @@ open a PR
 merge PR & delete branch
 - git switch main (switch current branch to main)
 - git pull (updates main branch from GitHub repo)
+- git branch -d branchname (delete branch)
 
 
 git show / git log
 - shows merges, PR, author, date, etc.
+
+git fetch / pull
+- fetch doesnt merge latest changes on current branch
+- pull merge latest changes
