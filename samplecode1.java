@@ -1,39 +1,41 @@
 import java.util.Scanner;
 
 public class samplecode1 {
-    public static void main(String[] args) {
 
-        Scanner input = new Scanner(System.in);
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
 
         String item;
-        int qty;
-        double price;
-        double total;
-        double cash;
+        int quantity;
+        double unitPrice;
+        double totalPayment;
+        double cashPayment;
         double change;
 
         System.out.print("Enter item: ");
-        item = input.nextLine();
+        item = scanner.nextLine();
 
         System.out.print("Enter quantity: ");
-        qty = input.nextInt();
+        quantity = scanner.nextInt();
 
         System.out.print("Enter price: ");
-        price = input.nextDouble();
+        unitPrice = scanner.nextDouble();
 
-        total = qty * price;
+        // Calculate the total payment for the item.
+        totalPayment = quantity * unitPrice;
 
         System.out.print("Enter cash payment: ");
-        cash = input.nextDouble();
+        cashPayment = scanner.nextDouble();
 
-        change = cash - total;
+        // Calculate the change to be given.
+        change = cashPayment - totalPayment;
 
         System.out.println("Item: " + item);
-        System.out.println("Quantity: " + qty);
-        System.out.println("Price: " + price);
-        System.out.println("Total Payment: " + total);
+        System.out.println("Quantity: " + quantity);
+        System.out.println("Price: " + unitPrice);
+        System.out.println("Total Payment: " + totalPayment);
         System.out.println("Change: " + change);
 
-        input.close();
+        scanner.close();
     }
 }
