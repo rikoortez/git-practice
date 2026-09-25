@@ -1,0 +1,12 @@
+Name: Enrico Orteza
+Course/Year: BSCS 3rd Year
+Favorite programming language: Python
+
+Why do you want to learn Git? 
+- Version control and using Git is an interesting topic for me!
+- I want to implement this in my coding journey!
+
+Why is Git useful for programmers?
+- Git is important for version control 
+- It is also used in corporate jobs 
+- Basically, it is a necessity in being a good programmer
