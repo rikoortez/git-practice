@@ -53,7 +53,7 @@ merge PR & delete branch
 - git push origin --delete branchname (delete remote branch)
 - git merge branchname (merge branchname to current branch)
 
-    
+
 git show / git log / git status
 - log: commit history, commit hash, author, date, commit message
 - show: details of commit
