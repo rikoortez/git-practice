@@ -63,3 +63,42 @@ git show / git log / git status
 git fetch / pull
 - fetch doesnt merge latest changes on current branch
 - pull merge latest changes
+
+=== from GitHub foundation ===
+git add -A
+- stages all files from working tree
+
+git commit -a -m "msg" / git commit -am
+- automatic staging of all TRACKED files and commiting them
+
+git commit --amend --no-edit
+- used for minor changes in code but still have the same commit msg (the last previous commit)
+
+git push --force-with-lease origin main
+- safely writes commit history on remote repo
+
+git checkout -- filename
+- restore file to last commited state; so if you delete it or change or smth, you can restore it from the last committed state
+
+rm filename / git rm filename
+- rm: delete file
+- git rm: untrack file
+
+git reset HEAD filename
+- reset tracking of file to recent commit
+
+git reset --hard HEAD^
+- goes to previous commit
+- then checkout so the file is tracked again
+
+git revert --no-edit HEAD
+- creates new commit where you undid all the things done on last commit
+- only those changes remove; undo the changes
+
+git checkout hashofcommit .
+- reverts all files back to the state of that commit
+- going back to commits way before
+- changes code but not the log
+
+git add foldername/*
+- stages all files inside foldername besides dot files (.env) and non-deleted files because of the * 
